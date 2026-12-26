@@ -1,0 +1,6 @@
+{
+  "name": "Web Portted Mario Karts",
+  "description": "A menu launcher for selecting and playing the attached Mario Kart Wii and Mario Kart Double Dash HTML web ports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
